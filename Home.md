@@ -8,4 +8,4 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 |--|--|--|
 |bro|bro|bro|
 
-![screenshot]("https://github.com/CQuintro/DemoCqu81/Documents-cqu-81_FEATURE/doc/img/usecase.png")
+![screenshot]("https://github.com/CQuintro/DemoCqu81/Documents-cqu-81_FEATURE/doc/img/usecase.png?raw=true")
